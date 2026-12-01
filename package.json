@@ -1,0 +1,34 @@
+{
+  "name": "ssh-tunnel-manager",
+  "version": "2.0.0",
+  "description": "Zero-dependency cross-platform SSH port forwarding daemon with auto-heal, conflict attribution, and a modern web control dashboard.",
+  "main": "tunnel.js",
+  "bin": {
+    "ssh-tunnel": "./tunnel.js"
+  },
+  "scripts": {
+    "start": "node tunnel.js start",
+    "open": "node tunnel.js open",
+    "run": "node tunnel.js run",
+    "stop": "node tunnel.js stop",
+    "status": "node tunnel.js status",
+    "restart": "node tunnel.js restart",
+    "check": "node tunnel.js check",
+    "ports": "node tunnel.js ports",
+    "logs": "node tunnel.js logs",
+    "icon": "node scripts/make-icon.js",
+    "test": "node --test test/tunnel.test.js"
+  },
+  "keywords": [
+    "ssh",
+    "tunnel",
+    "port-forwarding",
+    "keepalive",
+    "dashboard",
+    "cross-platform"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

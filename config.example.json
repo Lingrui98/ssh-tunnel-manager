@@ -1,0 +1,41 @@
+{
+  "host": "my-server",
+  "bind": "127.0.0.1",
+  "ports": [
+    8080,
+    {
+      "local": 15432,
+      "remote": 5432,
+      "probeMode": "tcp",
+      "label": "PostgreSQL"
+    }
+  ],
+  "sshExe": "ssh",
+  "controlPort": 47654,
+  "healthIntervalMs": 10000,
+  "probeIntervalMs": 30000,
+  "probeTimeoutMs": 4000,
+  "probeMode": "http",
+  "maxConsecutiveProbeFailures": 3,
+  "partialRetryMs": 120000,
+  "freePortRetryMs": 5000,
+  "startupTimeoutMs": 45000,
+  "backoffMs": [
+    2000,
+    5000,
+    10000,
+    20000,
+    30000,
+    60000
+  ],
+  "logMaxBytes": 5242880,
+  "sshOptions": {
+    "BatchMode": "yes",
+    "ConnectTimeout": 20,
+    "ExitOnForwardFailure": "no",
+    "ServerAliveInterval": 15,
+    "ServerAliveCountMax": 3,
+    "TCPKeepAlive": "yes",
+    "LogLevel": "ERROR"
+  }
+}

@@ -1,0 +1,14 @@
+[Unit]
+Description=SSH Tunnel Manager Daemon
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/ssh-tunnel-manager
+ExecStart=/usr/bin/env node %h/ssh-tunnel-manager/tunnel.js run
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
